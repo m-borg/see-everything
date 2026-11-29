@@ -25,7 +25,7 @@ Native macOS file search inspired by [Voidtools Everything](https://www.voidtool
 
 ### Download Release
 
-1. Download **`SeeEverything-v1.0.0-macos-arm64.zip`** from [Releases](https://github.com/m-borg/see-everything/releases).
+1. Download **`see-everything-v1.0.0.zip`** from [Releases](https://github.com/m-borg/see-everything/releases).
 2. Unzip and move `SeeEverything.app` to `/Applications`.
 3. If macOS Gatekeeper warns on first launch, run:
    ```bash
