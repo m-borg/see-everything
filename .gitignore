@@ -1,6 +1,7 @@
 .build/
 .swiftpm/
 .DS_Store
+Icon[[:cntrl:]]
 SeeEverything.app/
 *.zip
 *.dmg
